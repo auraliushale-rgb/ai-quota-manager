@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Quota Manager"
+  short_description: "Implement AI token quotas and usage accounting"
+  default_prompt: "Use AI Quota Manager to design and validate reserve, settlement, limits and provider accounting."

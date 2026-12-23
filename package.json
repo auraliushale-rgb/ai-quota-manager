@@ -1,0 +1,23 @@
+{
+  "name": "ai-quota-manager",
+  "version": "0.1.0",
+  "description": "Agent Skill and dependency-free reference runtime for AI token quotas and usage accounting",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "./ai-quota-manager/assets/quota-ledger.cjs",
+  "exports": {
+    ".": "./ai-quota-manager/assets/quota-ledger.cjs"
+  },
+  "files": [
+    "ai-quota-manager",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test ai-quota-manager/assets/quota-ledger.test.cjs"
+  }
+}
